@@ -1,5 +1,7 @@
 Various Ideas for light modes go here.
 
+## Static modes
+
 ### Color fill / wipe
 
 Start from one end and fill one by one to the other.
@@ -25,3 +27,13 @@ A pattern that is repeated for the length of the strip.
 
 -[0]-[0]-[1]-[1]-[2]-[2]-[0]-[0]-[1]-[1]-[2]-[2]-[0]-[0]-[1]-[1]-[2]-[2]-
 ```
+
+## Dynamic modifications
+
+### Rotation
+
+A rotation in either direction.
+
+### Sparkle
+
+A single random pixel that is turned to white
